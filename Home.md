@@ -6,5 +6,8 @@ CleftMUSH has a TON of awesome features, so this guide should help familiarize y
 This wiki is a complete guide to CleftMUSH, and will be a guide for installation, features, troubleshooting, and more.
 
 Content headers for the guide are in the sidebar on the right. Please click on them for more information. ➙
+![CleftMUSH](https://i.imgur.com/nv78Utl.jpg)
 
+
+The gif below showcases a few of the many optional themes
 ![CleftMUSH Themes](https://i.imgur.com/5ATIRIz.gif)
