@@ -7,4 +7,4 @@ This wiki is a complete guide to CleftMUSH, and will be a guide for installation
 
 Content headers for the guide are in the sidebar on the right. Please click on them for more information. ➙
 
-![CleftMUSH Themes](https://imgur.com/a/I24E8Yr)
+![CleftMUSH Themes](https://i.imgur.com/5ATIRIz.gif)
