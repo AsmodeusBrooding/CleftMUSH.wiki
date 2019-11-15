@@ -1,7 +1,7 @@
 The mapper for Cleft of Dimensions is not only an amazing graphical display, but also an extremely useful traveling tool.
 
 The mapper can remember where you've been, help you get from place to place, and let you search through names, notes, and descriptions to find something you might've written down, or something you're looking for.
-![Viorar Map](https://pasteboard.co/IGNJ6cj.png)
+![Viorar Map](https://github.com/AsmodeusBrooding/CleftMUSH-Wiki/blob/master/images/Screenshot%20(527).png?raw=true)
 
 `                 CleftMUSH Mapper Help: Index                            `
 
