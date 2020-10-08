@@ -8,4 +8,4 @@ Just click to download: [Download CleftMUSH](https://github.com/AsmodeusBrooding
 
  Alternatively, you can go directly to the Repository, as seen below. You will click CODE, and click Download ZIP
 
-![This is where you download the zip](https://imgur.com/zwEcwuV)
+![This is where you download the zip](https://i.imgur.com/zwEcwuV.png)
