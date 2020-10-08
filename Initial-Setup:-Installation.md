@@ -42,6 +42,7 @@ You should now be loaded into the game, and ready to play.
 If this is your initial setup on your character, the most important final step is:
 Type ```setup prompt``` on your character, and then "l" or "Look" and the windows should automatically populate.
 If they do not, then make sure your prompt is ON. 
+
 Type ```config``` to see if your prompt is ON or OFF.
 You can type prompt to toggle your prompt if it's off, and then try looking again with the "look" command.
 
