@@ -36,3 +36,13 @@ The next part is easy, just go to FILE -> OPEN WORLD -> CleftofDimensions.mcl as
 ![File Open](https://i.imgur.com/Znszb9u.png)
 
 ![Open world](https://i.imgur.com/O67HCk0.png)
+
+You should now be loaded into the game, and ready to play.
+
+If this is your initial setup on your character, the most important final step is:
+Type ```setup prompt``` on your character, and then "l" or "Look" and the windows should automatically populate.
+If they do not, then make sure your prompt is ON. You can type prompt to toggle your prompt. Then, try looking again.
+
+Congratulations, you should now be fully set up with CleftMUSH. 
+You may rearrange, resize, hide, or show any of the windows, and it's easy! 
+Check the CUSTOMIZATION page on the right to discover how..
