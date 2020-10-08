@@ -10,13 +10,17 @@ The next step is unzipping the folder, preferably to the DESKTOP or some other s
 (don't put it in program files)
 
 Now, let's open the client! 
-If you're on Windows, open up the CleftMUSH folder, and double click on MUSHclient.exe
+***
+```WINDOWS USERS```
+
+![WINDOWS](https://i.imgur.com/7KDSNEx.png)
+                  Open up the CleftMUSH folder, and double click on MUSHclient.exe
 
 ***
 ```LINUX USERS```
 
 ![LINUX](https://i.imgur.com/xz89jbj.png) 
-           Make sure you have WINE downloaded, found [HERE](https://www.winehq.org/) 
+                  Make sure you have WINE downloaded, found [HERE](https://www.winehq.org/) 
 
 CD (change directory) to your folder location and use ```wine MUSHclient.exe``` to run the program
 
