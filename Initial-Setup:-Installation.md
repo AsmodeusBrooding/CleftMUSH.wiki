@@ -20,6 +20,7 @@ If you're on Windows, open up the CleftMUSH folder, and double click on MUSHclie
 
 ![LINUX](https://i.imgur.com/xz89jbj.png) 
            Make sure you have WINE downloaded, found [HERE](https://www.winehq.org/) 
+
 CD (change directory) to your folder location and use ```wine MUSHclient.exe``` to run the program
 
 ***
