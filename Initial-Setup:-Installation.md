@@ -2,10 +2,10 @@ Welcome to CleftMUSH!
 
 This page will be your guide to a quick setup of the client!
 
-The first thing you will want to do to get started is to download the zip file of the client, which can be found here:
+The first thing you will want to do to get started is to download the zip file of the client.
 
-[Download CleftMUSH](https://github.com/AsmodeusBrooding/CleftMUSH)
+Just click to download: [Download CleftMUSH](https://github.com/AsmodeusBrooding/CleftMUSH/archive/master.zip)
 
-Just click to download, or go directly to the Repository, as seen here. You will click CODE, and click Download ZIP
+ Alternatively, you can go directly to the Repository, as seen below. You will click CODE, and click Download ZIP
 
 ![This is where you download the zip](https://i.imgur.com/srAfQNi.png)
