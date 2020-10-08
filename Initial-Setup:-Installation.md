@@ -9,7 +9,11 @@ Just click to download: [Download CleftMUSH](https://github.com/AsmodeusBrooding
 The next step is unzipping the folder, preferably to the DESKTOP or some other space that you have write access 
 (don't put it in program files)
 
-Now, let's open the client!
+Now, let's open the client! 
+If you're on Windows, open up the CleftMUSH folder, and double click on MUSHclient.exe
+
+If you're on Linux: Make sure you have WINE, found [HERE](https://www.winehq.org/),  cd to your folder location, and use 
+```wine MUSHclient.exe```
 
 ![Opening CleftMUSH](https://i.imgur.com/OFre6yB.png)
 
