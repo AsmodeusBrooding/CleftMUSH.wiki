@@ -9,3 +9,8 @@ Just click to download: [Download CleftMUSH](https://github.com/AsmodeusBrooding
  Alternatively, you can go directly to the Repository, as seen below. You will click CODE, and click Download ZIP
 
 ![This is where you download the zip](https://i.imgur.com/zwEcwuV.png)
+
+The next step is unzipping the folder, preferably to the DESKTOP or some other space that you have write access 
+(don't put it in program files)
+
+Now, let's open the client!
