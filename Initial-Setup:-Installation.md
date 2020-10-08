@@ -11,12 +11,12 @@ The next step is unzipping the folder, preferably to the DESKTOP or some other s
 
 Now, let's open the client!
 
-[Opening CleftMUSH](https://i.imgur.com/OFre6yB.png)
+![Opening CleftMUSH](https://i.imgur.com/OFre6yB.png)
 
 You will be greeted by the intro screen, and left wondering what to do.
 
 The next part is easy, just go to FILE -> OPEN WORLD -> CleftofDimensions.mcl as shown below.
 
-[File Open](https://i.imgur.com/Znszb9u.png)
+![File Open](https://i.imgur.com/Znszb9u.png)
 
-[Open world](https://i.imgur.com/O67HCk0.png)
+![Open world](https://i.imgur.com/O67HCk0.png)
