@@ -7,4 +7,5 @@ The first thing you will want to do to get started is to download the zip file o
 [Download CleftMUSH](https://github.com/AsmodeusBrooding/CleftMUSH)
 
 Just click to download, or go directly to the Repository, as seen here. You will click CODE, and click Download ZIP
-![This is where you download the zip](https://imgur.com/a/qaCdjYy)
+
+![This is where you download the zip](http://imgur.com/a/qaCdjYy)
