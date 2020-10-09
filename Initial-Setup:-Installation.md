@@ -41,8 +41,21 @@ You should now be loaded into the game, and ready to play: This is what you migh
 
 ![Opened World](https://i.imgur.com/OKFMs1K.png)
 
-If this is your initial setup on your character, the most important final step is:
-Type ```setup prompt``` on your character, and then ```l``` or ```Look``` and the windows should automatically populate.
+Please read the initial setup popup box to learn a bit about the client, and if you wish,
+you can make sure the popup never happens again by checking the bottom right.
+
+![We are here](https://i.imgur.com/QGxLKSD.png)
+
+After we click the X on the box, we see our windows. Noticing on the bottom right window
+it says to type ```setup prompt``` if you have not yet. 
+You can do this AFTER you create a new character and begin playing the game, otherwise there is no
+information to display.
+
+Now you're in the game, AWESOME! Below is a screenshot of what should appear...
+
+![We did it!](https://i.imgur.com/tjWW5Jm.png)
+
+If you DID use setup prompt, your windows should automatically populate.
 If they do not, then make sure your prompt is ON. 
 
 Type ```config``` to see if your prompt is ON or OFF.
