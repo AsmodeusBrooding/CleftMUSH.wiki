@@ -37,7 +37,9 @@ The next part is easy, just go to FILE -> OPEN WORLD -> CleftofDimensions.mcl as
 
 ![Open world](https://i.imgur.com/O67HCk0.png)
 
-You should now be loaded into the game, and ready to play.
+You should now be loaded into the game, and ready to play: This is what you might find...
+
+![Opened World](https://i.imgur.com/OKFMs1K.png)
 
 If this is your initial setup on your character, the most important final step is:
 Type ```setup prompt``` on your character, and then ```l``` or ```Look``` and the windows should automatically populate.
